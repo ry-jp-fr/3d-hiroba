@@ -58,6 +58,7 @@ export const WORK_PAGES: QrWorkPage[] = (
 // 「なぞりシート（クリスマス）」(tags なぞりシート購入, sends 特典_機種パネル).
 export const QR_REDIRECTS: Record<string, string> = {
   "line-xmas": "https://s.lmes.jp/landing-qr/2011389441-xwbPjx45?uLand=EwXkpd",
+  line: "https://s.lmes.jp/landing-qr/2011389441-xwbPjx45?uLand=bpY90F", // CS emails → 本体同梱QR
 };
 
 export const LINE_XMAS_PATH = "/q/line-xmas";
